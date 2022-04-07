@@ -129,7 +129,7 @@ You can also use the given files to create your own overlay directly into OBS.
 ### Methods
 
 Here is 2 examples of OBS overlays to get you started :
-- __[Overlay4RocketStats](https://github.com/Arubinu/RocketStats_overlay)__: Theme based on a __Browser__ source
+- __[RocketStats_overlay](https://github.com/Arubinu/RocketStats_overlay)__: Theme based on a __Browser__ source
 - __[Video by Rimey](https://drive.google.com/file/d/15ye_Iq-1lK_dkQKQvk_Ia5EwbTNEiViG/view?usp=sharing)__: Steps to use this overlay follows. Font used is [Azonix Regular](https://www.dafont.com/azonix.font). Video by [Rimey](https://twitter.com/Rimey_).
 
 ### Design
