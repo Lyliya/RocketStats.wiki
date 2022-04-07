@@ -41,7 +41,7 @@ A terminal should open to install the plugin. Follow the instructions on the ter
 <div align="center"><img src="../blob/master/images/release.png?raw=true" alt="" /></div>
 <br />
 
-On the main page of the project, click on the latest release in the side panel.
+On the main page of the project, click on the latest release in the side panel, or [click on this link](https://github.com/Arubinu/RocketStats/releases/latest).
 
 After that, click on the ZIP file to download it (the file should be named `RocketStats v[...].zip` and at the bottom of the page).
 
@@ -173,6 +173,19 @@ We allowed 3 different types of elements that you can move freely on the screen:
 - __Texts__ (with variables),
 - __Shapes__ (i.g. rectangle, triangle, ...),
 - __Images__ (animation support coming soon).
+
+### Additional themes
+
+You can add multiple themes to RocketStats right now:
+- Go to this address: [[https://github.com/Arubinu/RocketStats_themes]],
+- Click on the green button "__Code__" then on "Download ZIP",
+- From the RocketStats menu in Rocket League, click the "__Open folder__" button,
+- Open the "__RocketStats_themes__" folder,
+- Parallel open the previously downloaded ZIP,
+- Take all the folders contained in the ZIP (such as Marker),
+- Drag them into the "__RocketStats_themes__" folder.
+
+To make themes appear in the menu list of RocketStats (if it is already launched), click on the "__A__" button and see the list of themes.
 
 ### Create a theme
 
