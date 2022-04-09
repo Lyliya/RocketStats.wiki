@@ -19,7 +19,7 @@ Come join us on our <a href="https://discord.gg/weBCBE4">Discord</a>!
   </tr>
 </table>
 
-<div align="right">⟹<br />⟹<br />⟹<br />Consult the menu on the right (or at the bottom of the page on mobile) to go to the part that interests you.</div>
+<div align="right">⟹<br />⟹<br />⟹<br />Check out the menu on the right (or at the bottom of the page on mobile) to navigate through the different parts of this wiki.</div>
 
 # Installation
 
