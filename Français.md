@@ -67,7 +67,7 @@ Si vous souhaitez revenir à la version précédente du plugin, téléchargez l�
 
 La nouvelle version permet tout de même des modifications avancées du thème affiché en jeu, vous pouvez donc faire ces modifications en consultant la [partie relatant des thèmes](#modifier-un-th%C3%A8me).
 
-***Note:*** Pensez à supprimer la nouvelle version du plugin en suivant le [tutoriel disponible ici](https://bakkesmod.fandom.com/wiki/Troubleshooting#Manually_Uninstalling_BakkesMod) avant d'installer cette version (pour éviter la mise à jour automatique).
+***Note:*** Pensez à supprimer la nouvelle version du plugin en suivant le [tutoriel disponible ici](https://www.youtube.com/watch?v=CTi_eKhl3U8) avant d'installer cette version (pour éviter la mise à jour automatique).
 
 # Raccourcis
 
