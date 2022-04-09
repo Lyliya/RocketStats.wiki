@@ -67,6 +67,8 @@ Si vous souhaitez revenir à la version précédente du plugin, téléchargez l�
 
 La nouvelle version permet tout de même des modifications avancées du thème affiché en jeu, vous pouvez donc faire ces modifications en consultant la [partie relatant des thèmes](https://github.com/Lyliya/RocketStats/wiki/Fran%C3%A7ais/_edit#modifier-un-th%C3%A8me).
 
+***Note:*** Pensez à supprimer la nouvelle version du plugin en suivant le [tutoriel disponible ici](https://bakkesmod.fandom.com/wiki/Troubleshooting#Manually_Uninstalling_BakkesMod) avant d'installer cette version (pour éviter la mise à jour automatique).
+
 # Raccourcis
 
 Pour ajouter des raccourcis clavier:
