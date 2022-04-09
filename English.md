@@ -250,7 +250,7 @@ Each element is made up of several parameters:
 - `name`: may be used in future versions (so specify it as a precaution),
 - `value`: text parameter, can include [variables](#text),
 - `align` [left|center|right]: horizontal alignment,
-- `valign` [top|middle|bottom]: horizontal alignment,
+- `valign` [top|middle|bottom]: vertical alignment,
 - `color` [red, green, blue[, alpha]]: alpha channel is a percentage between __0.0__ and __1.0__,
 - `fill`: fill color of a shape (same format as "__color__"),
 - `stroke`: outline color of a shape (same format as "__color__", it is centered so protrudes outside as well as inside depending on the thickness),
