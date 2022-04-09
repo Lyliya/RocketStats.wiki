@@ -69,7 +69,7 @@ If you don't like the update and you want to go back to the previous version of 
 
 The latest version allows advanced modifications of the theme displayed in game, so you can make these modifications by consulting the [part relating to themes](#edit-a-theme).
 
-***Note:*** Remember to remove the new version of the plugin by following the [tutorial available here](https://bakkesmod.fandom.com/wiki/Troubleshooting#Manually_Uninstalling_BakkesMod) before installing this version (to avoid automatic updating).
+***Note:*** Remember to remove the new version of the plugin by following the [tutorial available here](https://www.youtube.com/watch?v=CTi_eKhl3U8) before installing this version (to avoid automatic updating).
 
 # Shortcuts
 
