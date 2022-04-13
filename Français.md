@@ -289,15 +289,21 @@ Donc soit ils sont présentés directement avec un entier, soit ils sont entour�
 #### Texte
 
 Voici les variables acceptés (chaque variable dépend du mode sélectionné):
+- `Games`: le nombre de parties jouées,
 - `GameMode`: le mode de jeu actuel (__Duel__, __Chaos__, etc...),
 - `Rank`: le rang actuel (__Gold III__, __Champion II__, etc...),
+- `RankName`: uniquement le nom du rang,
+- `RankNumber`: uniquement le numéro du rang,
 - `Div`: la division actuelle de votre rang (__Div. 4__, __Div .1__),
+- `DivName`: uniquement le nom de la division,
+- `DivNumber`: uniquement le numéro de la division,
 - `MMR`: vos points dans chaque mode de jeu (permet de calculer votre rang),
 - `MMRChange`: la différence de MMR entre deux parties,
 - `MMRCumulChange`: la différence totale cumulée du __MMR__,
 - `Win`: le nombre de parties gagnés,
 - `Loss`: le nombre de parties perdues,
 - `Streak`: le nombre de parties gagnées ou perdues d'affilées,
+- `WinRatio`: la différence entre les parties gagnées et les parties perdues,
 - `Demolition`: le nombre de fois où vous détruisez des adversaires,
 - `DemolitionsCumul`: le nombre de démolitions cumulées,
 - `DemolitionsMatch`: le nombre de démolitions dans le match,
