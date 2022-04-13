@@ -274,15 +274,21 @@ Each element is made up of several parameters:
 To use variables in text elements, you need to enclose the variable name with double curly brackets (i.g. for mmr variable: `"MMR: {{MMR}}"` will display `MMR: 1000` if you have 1000 MMR)
 
 Available variables:
+- `Games`: the number of games played,
 - `GameMode`: current gamemode (__Duel__, __Chaos__, ...),
 - `Rank`: current rank (__Gold III__, __Champion II__, etc),
+- `RankName`: only the rank name,
+- `RankNumber`: only the rank number,
 - `Div`: current rank division (__Div. 4__, __Div. 1__),
+- `DivName`: only the division name,
+- `DivNumber`: only the division number,
 - `MMR`: MMR in current gamemode,
 - `MMRChange`: last change in your MMR (delta for 1 match),
 - `MMRCumulChange`: total change in your MMR (delta for whole session),
 - `Win`: number of matches won,
 - `Loss`: number of matches lost,
 - `Streak`: curent streak,
+- `WinRatio`: the difference between games won and games lost,
 - `Demolition`: demos count,
 - `DemolitionsCumul`: demos count in current session,
 - `DemolitionsMatch`: demos count in current match (regardless of player),
