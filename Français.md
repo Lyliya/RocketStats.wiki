@@ -82,7 +82,7 @@ Pour ajouter des raccourcis clavier:
 - Tapez la commande que vous souhaitez lier à cette clé,
     - `togglemenu rocketstats`: Masque l'intégralité du plugin en jeu (bouton de menu inclus),
     - `toggle cl_rocketstats_settings 0 1`: Masque uniquement le menu de RocketStats,
-    - `toggle rs_toggle_logo 0 1`: Masque le logo du menu,
+    - `toggle rs_toggle_logo 0 1; writeconfig`: Masque le logo du menu,
     - `toggle rs_disp_overlay 0 1`: Masque l'overlay globalement,
     - `toggle rs_enable_inmenu 0 1`: Masque l'overlay dans les menus,
     - `toggle rs_enable_ingame 0 1`: Masque l'overlay en cours de partie,
