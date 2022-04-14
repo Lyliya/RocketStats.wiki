@@ -84,7 +84,7 @@ To add hotkeys, you need to:
 - Type the command that you want to bind to that key,
     - `togglemenu rocketstats`: hide IG overlay completely (with menu button),
     - `toggle cl_rocketstats_settings 0 1`: hide RS menu only,
-    - `toggle rs_toggle_logo 0 1`: Hides menu logo,
+    - `toggle rs_toggle_logo 0 1; writeconfig`: Hides menu logo,
     - `toggle rs_disp_overlay 0 1`: Hides the overlay globally,
     - `toggle rs_enable_inmenu 0 1`: Hides the overlay in the menus,
     - `toggle rs_enable_ingame 0 1`: Hides the in-game overlay,
