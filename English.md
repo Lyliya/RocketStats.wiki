@@ -290,7 +290,7 @@ Available variables:
 - `Loss`: number of matches lost,
 - `Streak`: curent streak,
 - `WinRatio`: the difference between games won and games lost,
-- `WinPercentage`: `WinRatio` but in percentage,
+- `WinPercentage`: `WinRatio` but in percent,
 - `Demolition`: demos count,
 - `DemolitionsCumul`: demos count in current session,
 - `DemolitionsMatch`: demos count in current match (regardless of player),
