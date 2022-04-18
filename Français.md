@@ -305,6 +305,7 @@ Voici les variables acceptés (chaque variable dépend du mode sélectionné):
 - `Loss`: le nombre de parties perdues,
 - `Streak`: le nombre de parties gagnées ou perdues d'affilées,
 - `WinRatio`: la différence entre les parties gagnées et les parties perdues,
+- `WinPercentage`: `WinRatio` mais en pourcent,
 - `Demolition`: le nombre de fois où vous détruisez des adversaires,
 - `DemolitionsCumul`: le nombre de démolitions cumulées,
 - `DemolitionsMatch`: le nombre de démolitions dans le match,
