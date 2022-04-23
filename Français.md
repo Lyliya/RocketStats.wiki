@@ -126,8 +126,13 @@ Le menu s'affiche et se masque en cliquant sur le logo de RocketStats visible à
     - __Afficher pendant le jeu__: Affiche l'overlay uniquement en jeu,
     - __Activer la virgule flottante__: Montre les nombres après la virgule pour le MMR, le MMRChange, ainsi que le MMRChangeCumul,
     - __Prévisualiser le rang__: Affiche votre rang même si vous n'avez pas encore fini vos 10 parties de qualification,
-    - __Remplacer MMR par MMRChange__: Remplacez l'information MMR par celle du MMRChange sur l'overlay sans modifier son fichier de configuration,
-    - __Remplacer MMRChange par MMR__: Remplacez l'information MMRChange par celle du MMR sur l'overlay sans modifier son fichier de configuration.
+    - __Conversion en nombres romain__: Change "Diamant 1 Div. 2" en  "Diamant I Div. II",
+    - __MMR => MMRChange__: Remplacez l'information MMR par celle du MMRChange sur l'overlay sans modifier son fichier de configuration,
+    - __MMR => MMRCumulChange__: Remplacez l'information MMR par celle du MMRCumulChange sur l'overlay sans modifier son fichier de configuration,
+    - __MMRChange => MMR__: Remplacez l'information MMRChange par celle du MMR sur l'overlay sans modifier son fichier de configuration,
+    - __MMRChange => MMRCumulChange__: Remplacez l'information MMRChange par celle du MMRCumulChange sur l'overlay sans modifier son fichier de configuration,
+    - __MMRCumulChange => MMR__: Remplacez l'information MMRCumulChange par celle du MMR sur l'overlay sans modifier son fichier de configuration,
+    - __MMRCumulChange => MMRChange__: Remplacez l'information MMRCumulChange par celle du MMRChange sur l'overlay sans modifier son fichier de configuration.
 6. Choisissez les fichiers à écrire lors de la mise à jour des informations (décochez les fichiers non utilisés pour éviter les écritures disque inutiles),
 7. Remplace les valeurs par "__##__" dans le cas où vous ne souhaitez pas connaitre celle-ci (utile pour des prédictions Twitch par exemple).
 
