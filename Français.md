@@ -239,7 +239,8 @@ Vous trouvez le nom de l'auteur du thème (vous), sa version et sa date, etc...:
 - `y`: position sur l'axe Y (réglable depuis l'interface, en pourcentage de __0.0__ à __1.0__ ou en calcul),
 - `width`: taille sur l'axe X (permet d'utiliser les pourcentages sur les éléments),
 - `height`: taille sur l'axe Y (permet d'utiliser les pourcentages sur les éléments),
-- `font`: si vous souhaitez utiliser une police d'écriture, format: `[{nom}, {taille}]`, le nom est le nom de la police dans le dossier "__fonts__" et la taille est la taille de base de la police (vous pouvez utiliser "__scale__" pour la changer avec des pourcentages),
+- `font`: si vous souhaitez utiliser une police d'écriture (par défaut), format: `[{nom}, {taille}]`, le nom est le nom de la police dans le dossier "__fonts__" et la taille est la taille de base de la police (vous pouvez utiliser "__scale__" pour la changer avec des pourcentages),
+- `fonts`: permet désormais d'utiliser plusieurs polices d'écriture en utilisant le même format que __font__, format: [ [{nom1}, {taille1}], [{nom2}, {taille2}] ],
 - `scale` [0 - 10 +/- 0.001]: zoom (réglable depuis l'interface),
 - `rotate` [-180 - 180 +/- 0.01]: inclinaison (réglable depuis l'interface),
 - `opacity` [0 - 1 +/- 0.01]: transparence (plus ou moins visible, réglable depuis l'interface).
@@ -256,6 +257,7 @@ __Si vous modifiez un thème de base (ceux fourni et non les thèmes supplément
 Chaque élément a ses propres paramètres, en voici quelques-uns:
 - `visible` [true|false]: permet de forcer le masquage d'un élément, en le mettant à "__false__",
 - `name`: le nom n'est pas important pour le moment, mais prévoyez de différencier vos éléments pour les versions ultérieures,
+- `font`: le nom de la police de caractères à utiliser (si ce n'est pas celle choisi par défaut),
 - `value`: est souvent utilisé pour les textes, et peut inclure des [variables](#text),
 - `align` [left|center|right]: prend trois valeurs pour l'alignement horizontal,
     - `left`: alignement à gauche (valeur par défaut),
