@@ -126,8 +126,13 @@ The menu is toggled using the RS logo visible on the left on the "__Play__" butt
     - __Show in match__: Display overlay in a match,
     - __Enable floating point__: Display floating-point value instead of integers for the MMR, MMRChange and MMRChangeCumul,
     - __Preview rank__: Display your current rank in ranked gamemodes,
-    - __Replace MMR with MMRChange__: Replace MMR data by MMRChange on the overlay without changing the config file,
-    - __Remplace MMRChange with MMR__: Replace MMRChange data by MMR on the overlay without changing the config file.
+    - __Conversion to roman numerals__: Change "Diamond 1 Div. 2" to "Diamond I Div. II",
+    - __MMR => MMRChange__: Replace MMR data by MMRChange on the overlay without changing the config file,
+    - __MMR => MMRCumulChange__: Replace MMR data by MMRCumulChange on the overlay without changing the config file,
+    - __MMRChange => MMR__: Replace MMRChange data by MMR on the overlay without changing the config file,
+    - __MMRChange => MMRCumulChange__: Replace MMRChange data by MMRCumulChange on the overlay without changing the config file,
+    - __MMRCumulChange => MMR__: Replace MMRCumulChange data by MMR on the overlay without changing the config file,
+    - __MMRCumulChange => MMRChange__: Replace MMRCumulChange data by MMRChange on the overlay without changing the config file.
 6. Choose files to display while updating values (untick unused files to prevent overuse of your disk),
 7. Remplace values by "__##__" if you don't want to show it (useful for Twitch predictions).
 
@@ -241,6 +246,7 @@ Every numerical field can be modified in the RocketStats menu.
 - `width`: overlay width (mandatory to use percentages),
 - `height`: overlay height (mandatory to use percentages),
 - `font`: if you want to use a specific font, format: `[{name}, {size}]`, name is the font name in the "__fonts__" folder and size is the base font size (can be changed with the scale factor),
+- `fonts`: now allows to use multiple fonts using the same format as __font__, format: `[ [{name1}, {size1}], [{name2}, {size2}] ]`,
 - `scale` [0 - 10 +/- 0.001]: base scale,
 - `rotate` [-180 - 180 +/- 0.01]: base rotation,
 - `opacity` [0 - 1 +/- 0.01]: alpha value (transparency, adjustable from the interface),
@@ -257,6 +263,7 @@ __If you modify a basic theme (those provided and not the additional themes), an
 Each element is made up of several parameters:
 - `visible` [true|false]: element will be displayed,
 - `name`: may be used in future versions (so specify it as a precaution),
+- `font`: the name of the font to use (if it is not the one chosen by default),
 - `value`: text parameter, can include [variables](#text),
 - `align` [left|center|right]: horizontal alignment,
 - `valign` [top|middle|bottom]: vertical alignment,
