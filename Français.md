@@ -245,7 +245,7 @@ Vous trouvez le nom de l'auteur du thème (vous), sa version et sa date, etc...:
 - `width`: taille sur l'axe X (permet d'utiliser les pourcentages sur les éléments),
 - `height`: taille sur l'axe Y (permet d'utiliser les pourcentages sur les éléments),
 - `font`: si vous souhaitez utiliser une police d'écriture (par défaut), format: `[{nom}, {taille}]`, le nom est le nom de la police dans le dossier "__fonts__" et la taille est la taille de base de la police (vous pouvez utiliser "__scale__" pour la changer avec des pourcentages),
-- `fonts`: permet désormais d'utiliser plusieurs polices d'écriture en utilisant le même format que __font__, format: [ [{nom1}, {taille1}], [{nom2}, {taille2}] ],
+- `fonts`: permet désormais d'utiliser plusieurs polices d'écriture en utilisant le même format que __font__, format: `[ [{nom1}, {taille1}], [{nom2}, {taille2}] ]`,
 - `scale` [0 - 10 +/- 0.001]: zoom (réglable depuis l'interface),
 - `rotate` [-180 - 180 +/- 0.01]: inclinaison (réglable depuis l'interface),
 - `opacity` [0 - 1 +/- 0.01]: transparence (plus ou moins visible, réglable depuis l'interface).
