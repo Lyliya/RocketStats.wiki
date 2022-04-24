@@ -195,7 +195,7 @@ Nous avons autorisé 3 types d'éléments différents que vous pouvez déplacer 
 ### Thèmes supplémentaires
 
 Vous pouvez ajouter plusieurs thèmes à RocketStats dès à présent:
-- Rendez-vous à cette adresse: [[https://github.com/Arubinu/RocketStats_themes]],
+- Rendez-vous à cette adresse en l'ouvrant dans un autre onglet: [[https://github.com/Arubinu/RocketStats_themes]],
 - Cliquez sur le bouton vert "__Code__" puis sur "Download ZIP",
 - Dans le menu RocketStats dans Rocket League, cliquez sur le bouton "__Ouvrir le dossier__",
 - Ouvrez le dossier "__RocketStats_themes__",
