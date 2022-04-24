@@ -195,7 +195,7 @@ We allowed 3 different types of elements that you can move freely on the screen:
 ### Additional themes
 
 You can add multiple themes to RocketStats right now:
-- Go to this address: [[https://github.com/Arubinu/RocketStats_themes]],
+- Go to this address by opening it in another tab: [[https://github.com/Arubinu/RocketStats_themes]],
 - Click on the green button "__Code__" then on "Download ZIP",
 - From the RocketStats menu in Rocket League, click the "__Open folder__" button,
 - Open the "__RocketStats_themes__" folder,
