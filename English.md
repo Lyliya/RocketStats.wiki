@@ -295,7 +295,7 @@ Available variables:
 - `MMRCumulChange`: total change in your MMR (delta for whole session),
 - `Win`: number of matches won,
 - `Loss`: number of matches lost,
-- `Streak`: curent streak,
+- `Streak`: current streak,
 - `WinRatio`: the difference between games won and games lost,
 - `WinPercentage`: `WinRatio` but in percent,
 - `Demolition`: demos count,
