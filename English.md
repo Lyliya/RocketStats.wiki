@@ -282,28 +282,85 @@ Each element is made up of several parameters:
 To use variables in text elements, you need to enclose the variable name with double curly brackets (i.g. for mmr variable: `"MMR: {{MMR}}"` will display `MMR: 1000` if you have 1000 MMR)
 
 Available variables:
-- `Games`: the number of games played,
-- `GameMode`: current gamemode (__Duel__, __Chaos__, ...),
-- `Rank`: current rank (__Gold III__, __Champion II__, etc),
-- `RankName`: only the rank name,
-- `RankNumber`: only the rank number,
-- `Div`: current rank division (__Div. 4__, __Div. 1__),
-- `DivName`: only the division name,
-- `DivNumber`: only the division number,
-- `MMR`: MMR in current gamemode,
-- `MMRChange`: last change in your MMR (delta for 1 match),
-- `MMRCumulChange`: total change in your MMR (delta for whole session),
-- `Win`: number of matches won,
-- `Loss`: number of matches lost,
-- `Streak`: current streak,
-- `WinRatio`: the difference between games won and games lost,
-- `WinPercentage`: `WinRatio` but in percent,
-- `Demolition`: demos count,
-- `DemolitionsCumul`: demos count in current session,
-- `DemolitionsMatch`: demos count in current match (regardless of player),
-- `Death`: death count,
-- `DeathCumul`: death count in current session,
-- `DeathMatch`: death count in current match (regardless of player).
+- General:
+    - `Games`: the number of games played,
+    - `GameMode`: current gamemode (__Duel__, __Chaos__, ...),
+    - `Rank`: current rank (__Gold III__, __Champion II__, etc),
+    - `RankName`: only the rank name,
+    - `RankNumber`: only the rank number,
+    - `Div`: current rank division (__Div. 4__, __Div. 1__),
+    - `DivName`: only the division name,
+    - `DivNumber`: only the division number,
+    - `MMR`: MMR in current gamemode,
+    - `MMRChange`: last change in your MMR (delta for 1 match),
+    - `MMRCumulChange`: total change in your MMR (delta for whole session),
+    - `Win`: number of matches won,
+    - `Loss`: number of matches lost,
+    - `Streak`: current streak,
+    - `WinRatio`: the difference between games won and games lost,
+    - `WinPercentage`: `WinRatio` but in percent.
+- Shots:
+    - `Clear`: hit the ball away from your own goal area,
+    - `Assist`: pass the ball to a teammate who scores,
+    - `Center`: hit the ball towards the center of the field near the opposing goal,
+    - `AerialHit`: hit the ball while in the air (above goal height),
+    - `BicycleHit`: hit the ball by flipping backwards into it,
+    - `ShotOnGoal`: hit the ball towards the opponent team's goal.
+- Saves:
+    - `Save`: block a shot on your goal,
+    - `EpicSave`: block a shot on goal that's on the verge of scoring.
+- Goal:
+    - `Goal`: hit the ball into the opponent's goal,
+    - `OwnGoal`: but contre son propre camp,
+    - `LongGoal`: score a goal from a great distance (past half-field),
+    - `PoolShot`: score a goal by hitting an opponent into the ball,
+    - `AerialGoal`: score a goal from an aerial hit (a hit on the ball above goal height),
+    - `TurtleGoal`: score a goal by hitting the ball while upside-down,
+    - `BicycleGoal`: score a goal from a `BicycleHit`,
+    - `OvertimeGoal`: score a goal after the regulation time has ended,
+    - `BackwardsGoal`: score a goal by hitting the ball driving backwards,
+    - `HoopsSwishGoal`: in Hoops, score a goal without the ball hitting anything on the way in,
+- Dropshot:
+    - `BreakoutDamage`: hit a tile with the ball in its first or second phase,
+    - `BreakoutDamageLarge`: hit a tile with the ball in its third or final phase.
+- Knockout:
+    - `KnockoutKO`: [...],
+    - `KnockoutDeath`: [...],
+    - `KnockoutAssist`: [...],
+    - `KnockoutThrown`: [...],
+    - `KnockoutWinner`: [...],
+    - `KnockoutGrabbed`: [...],
+    - `KnockoutDoubleKO`: [...],
+    - `KnockoutHeavyHit`: [...],
+    - `KnockoutHitTaken`: [...],
+    - `KnockoutLightHit`: [...],
+    - `KnockoutTripleKO`: [...],
+    - `KnockoutBlockTaken`: [...],
+    - `KnockoutHeavyBlock`: [...],
+    - `KnockoutLightBlock`: [...],
+    - `KnockoutPlayerThrown`: [...],
+    - `KnockoutPlayerGrabbed`: [...],
+    - `KnockoutAerialHeavyHit`: [...],
+    - `KnockoutAerialLightHit`: [...].
+- Miscs:
+    - `Death`: get demolished by another player,
+    - `Savior`: block 3 shots on goal in a single game,
+    - `LowFive`: give a congratulatory bump to your team's goal-scorer after the goal,
+    - `HatTrick`: score 3 goals in a single game	,
+    - `HighFive`: give a high-flying congratulatory bump to your team's goal-scorer after the goal,
+    - `Playmaker`: have 3 assists in a single game,
+    - `FirstTouch`: be the first to touch the ball on kickoff,
+    - `Demolitions`: demolish another player.
+- Accolades:
+    - `MVP`: earn the highest score in a match (you must be on the winning team),
+    - `CarTouches`: [...],
+    - `FastestGoal`: [...],
+    - `SlowestGoal`: [...],
+    - `BoostPickups`: [...],
+    - `FurthestGoal`: [...],
+    - `MostBallTouches`: [...],
+    - `MostBoostPickups`: [...],
+    - `FewestBallTouches`: [...].
 
 Text element example:
 ```json
