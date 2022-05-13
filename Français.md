@@ -297,28 +297,85 @@ Donc soit ils sont présentés directement avec un entier, soit ils sont entour�
 #### Texte
 
 Voici les variables acceptés (chaque variable dépend du mode sélectionné):
-- `Games`: le nombre de parties jouées,
-- `GameMode`: le mode de jeu actuel (__Duel__, __Chaos__, etc...),
-- `Rank`: le rang actuel (__Gold III__, __Champion II__, etc...),
-- `RankName`: uniquement le nom du rang,
-- `RankNumber`: uniquement le numéro du rang,
-- `Div`: la division actuelle de votre rang (__Div. 4__, __Div .1__),
-- `DivName`: uniquement le nom de la division,
-- `DivNumber`: uniquement le numéro de la division,
-- `MMR`: vos points dans chaque mode de jeu (permet de calculer votre rang),
-- `MMRChange`: la différence de MMR entre deux parties,
-- `MMRCumulChange`: la différence totale cumulée du __MMR__,
-- `Win`: le nombre de parties gagnés,
-- `Loss`: le nombre de parties perdues,
-- `Streak`: le nombre de parties gagnées ou perdues d'affilées,
-- `WinRatio`: la différence entre les parties gagnées et les parties perdues,
-- `WinPercentage`: `WinRatio` mais en pourcent,
-- `Demolition`: le nombre de fois où vous détruisez des adversaires,
-- `DemolitionsCumul`: le nombre de démolitions cumulées,
-- `DemolitionsMatch`: le nombre de démolitions dans le match,
-- `Death`: le nombre de fois où vous avez été détruit,
-- `DeathCumul`: le nombre de fois où vous avez été détruit, cumulé,
-- `DeathMatch`: le nombre de fois où vous avez été détruit du match.
+- Générales:
+    - `Games`: le nombre de parties jouées,
+    - `GameMode`: le mode de jeu actuel (__Duel__, __Chaos__, etc...),
+    - `Rank`: le rang actuel (__Gold III__, __Champion II__, etc...),
+    - `RankName`: uniquement le nom du rang,
+    - `RankNumber`: uniquement le numéro du rang,
+    - `Div`: la division actuelle de votre rang (__Div. 4__, __Div .1__),
+    - `DivName`: uniquement le nom de la division,
+    - `DivNumber`: uniquement le numéro de la division,
+    - `MMR`: vos points dans chaque mode de jeu (permet de calculer votre rang),
+    - `MMRChange`: la différence de MMR entre deux parties,
+    - `MMRCumulChange`: la différence totale cumulée du __MMR__,
+    - `Win`: le nombre de parties gagnés,
+    - `Loss`: le nombre de parties perdues,
+    - `Streak`: le nombre de parties gagnées ou perdues d'affilées,
+    - `WinRatio`: la différence entre les parties gagnées et les parties perdues,
+    - `WinPercentage`: `WinRatio` mais en pourcent.
+- Tirs:
+    - `Clear`: frapper la balle loin de votre propre surface de but,
+    - `Assist`: passer le ballon à un coéquipier qui marque,
+    - `Center`: frapper la balle vers le centre du terrain près du but adverse,
+    - `AerialHit`: frapper la balle en l'air (au-dessus de la hauteur du but),
+    - `BicycleHit`: frapper la balle en la retournant dedans,
+    - `ShotOnGoal`: frapper le ballon vers le but de l'équipe adverse.
+- Sauvées:
+    - `Save`: bloquer un tir au but,
+    - `EpicSave`: bloquer un tir au but qui est sur le point de rentrer.
+- Buts:
+    - `Goal`: frapper le ballon dans le but adverse,
+    - `OwnGoal`: but contre son propre camp,
+    - `LongGoal`: marquer un but d'une grande distance (au-delà du demi-terrain),
+    - `PoolShot`: marquer un but en frappant un adversaire dans le ballon,
+    - `AerialGoal`: marquer un but à partir d'un coup aérien (un coup sur le ballon au-dessus de la hauteur du but),
+    - `TurtleGoal`: marquer un but en frappant la balle à l'envers,
+    - `BicycleGoal`: marquer un but sur un `BicycleHit`,
+    - `OvertimeGoal`: marquer un but après la fin du temps réglementaire,
+    - `BackwardsGoal`: marquer un but en frappant le ballon en reculant,
+    - `HoopsSwishGoal`: en Panier, marquez un but sans que le ballon ne touche quoi que ce soit sur le chemin,
+- Dropshot:
+    - `BreakoutDamage`: frapper une tuile avec la balle dans sa première ou deuxième phase,
+    - `BreakoutDamageLarge`: frapper une tuile avec la balle dans sa troisième ou dernière phase.
+- Knockout:
+    - `KnockoutKO`: [...],
+    - `KnockoutDeath`: [...],
+    - `KnockoutAssist`: [...],
+    - `KnockoutThrown`: [...],
+    - `KnockoutWinner`: [...],
+    - `KnockoutGrabbed`: [...],
+    - `KnockoutDoubleKO`: [...],
+    - `KnockoutHeavyHit`: [...],
+    - `KnockoutHitTaken`: [...],
+    - `KnockoutLightHit`: [...],
+    - `KnockoutTripleKO`: [...],
+    - `KnockoutBlockTaken`: [...],
+    - `KnockoutHeavyBlock`: [...],
+    - `KnockoutLightBlock`: [...],
+    - `KnockoutPlayerThrown`: [...],
+    - `KnockoutPlayerGrabbed`: [...],
+    - `KnockoutAerialHeavyHit`: [...],
+    - `KnockoutAerialLightHit`: [...].
+- Divers:
+    - `Death`: se faire démolir par un autre joueur,
+    - `Savior`: bloquer 3 tirs au but en un seul match,
+    - `LowFive`: félicitez le buteur de votre équipe après le but,
+    - `HatTrick`: marquer 3 buts en un seul match,
+    - `HighFive`: féliciter de haut vol le buteur de votre équipe après le but,
+    - `Playmaker`: avoir 3 passes décisives en un seul match`,
+    - `FirstTouch`: être le premier à toucher le ballon au coup d'envoi,
+    - `Demolitions`: démolir un autre joueur.
+- Distinctions:
+    - `MVP`: obtenir le meilleur score dans un match (vous devez faire partie de l'équipe gagnante),
+    - `CarTouches`: [...],
+    - `FastestGoal`: [...],
+    - `SlowestGoal`: [...],
+    - `BoostPickups`: [...],
+    - `FurthestGoal`: [...],
+    - `MostBallTouches`: [...],
+    - `MostBoostPickups`: [...],
+    - `FewestBallTouches`: [...].
 
 Comme vous pouvez le voir, le texte comprend une variable précédée d'un titre. Vous pouvez l'arranger comme bon vous semble.
 
