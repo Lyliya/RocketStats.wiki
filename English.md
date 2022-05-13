@@ -362,6 +362,15 @@ Available variables:
     - `MostBoostPickups`: [...],
     - `FewestBallTouches`: [...].
 
+Some of these variables have a `Match` version and a `Cumul` version (such as `DemolitionsMatch` and `DemolitionsCumul`), knowing that the normal version is linked to the mode chosen in the menu.
+For the normal versions and those mentioned above, there is a `Team` version and a `Total` version (such as `TeamDemolitionsMatch` and `TeamDemolitionsCumul`).
+
+Here are the details of its releases:
+- `Match`: only converts the statistics of the current game (is therefore reset at the start of the next game),
+- `Cumulation`: gathers the statistics of all the game modes (is therefore not influenced by the mode chosen in the menu),
+- `Team`: identifies the statistics of your team,
+- `Total`: gathers the statistics of your whole team (including you).
+
 Text element example:
 ```json
 {
