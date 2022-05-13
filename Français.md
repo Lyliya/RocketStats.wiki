@@ -377,7 +377,16 @@ Voici les variables acceptés (chaque variable dépend du mode sélectionné):
     - `MostBoostPickups`: [...],
     - `FewestBallTouches`: [...].
 
-Comme vous pouvez le voir, le texte comprend une variable précédée d'un titre. Vous pouvez l'arranger comme bon vous semble.
+Certaines de ces variables ont une version `Match` et une version `Cumul` (tel que `DemolitionsMatch` et `DemolitionsCumul`), sachant que la version normale est liée au mode choisi dans le menu.
+Pour les versions normales et celles citées ci-dessus, il y a une version `Team` et une version `Total` (tel que `TeamDemolitionsMatch` et `TeamDemolitionsCumul`).
+
+Voici les détails de ses versions:
+- `Match`: converve uniquement les statistiques de la partie en cours (est donc réinitialisé au début de la prochaine partie),
+- `Cumul`: regroupe les statistiques de tous les modes de jeu (n'est donc pas influencé par le mode choisi dans le menu),
+- `Team`: cercerne les statistique de votre équipe,
+- `Total`: regroupe les statistique de toute votre équipe (vous y compris).
+
+Comme vous pouvez le voir dans l'exemple suivant, le texte comprend une variable précédée d'un titre. Vous pouvez l'arranger comme bon vous semble.
 
 ```json
 {
