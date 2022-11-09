@@ -339,24 +339,24 @@ Voici les variables acceptés (chaque variable dépend du mode sélectionné):
     - `BreakoutDamage`: frapper une tuile avec la balle dans sa première ou deuxième phase,
     - `BreakoutDamageLarge`: frapper une tuile avec la balle dans sa troisième ou dernière phase.
 - Knockout:
-    - `KnockoutKO`: [...],
-    - `KnockoutDeath`: [...],
-    - `KnockoutAssist`: [...],
-    - `KnockoutThrown`: [...],
-    - `KnockoutWinner`: [...],
-    - `KnockoutGrabbed`: [...],
-    - `KnockoutDoubleKO`: [...],
-    - `KnockoutHeavyHit`: [...],
-    - `KnockoutHitTaken`: [...],
-    - `KnockoutLightHit`: [...],
-    - `KnockoutTripleKO`: [...],
-    - `KnockoutBlockTaken`: [...],
-    - `KnockoutHeavyBlock`: [...],
-    - `KnockoutLightBlock`: [...],
-    - `KnockoutPlayerThrown`: [...],
-    - `KnockoutPlayerGrabbed`: [...],
-    - `KnockoutAerialHeavyHit`: [...],
-    - `KnockoutAerialLightHit`: [...].
+    - `KnockoutKO`: tuer quelqu'un,
+    - `KnockoutDoubleKO`: tuer 2 joueurs à la suite,
+    - `KnockoutTripleKO`: tuer 3 joueurs à la suite,
+    - `KnockoutDeath`: se faire tuer par quelqu'un,
+    - `KnockoutAssist`: aider à tuer quelqu'un,
+    - `KnockoutGrabbed`: quand vous êtes attrapé par quelqu'un,
+    - `KnockoutThrown`: quand vous êtes projeté par quelqu'un,
+    - `KnockoutWinner`: gagner le match,
+    - `KnockoutLightHit`: frapper quelqu'un sans être à une vitesse supersonique,
+    - `KnockoutHeavyHit`: frapper quelqu'un en étant à une vitesse supersonique,
+    - `KnockoutHitTaken`: être frappé par quelqu'un,
+    - `KnockoutBlockTaken`: être bloqué par quelqu'un,
+    - `KnockoutLightBlock`: bloquer quelqu'un sans qu'il soit à une vitesse supersonique,
+    - `KnockoutHeavyBlock`: bloquer quelqu'un alors qu'il est à une vitesse supersonique,
+    - `KnockoutPlayerThrown`: jeter quelqu'un,
+    - `KnockoutPlayerGrabbed`: attraper quelqu'un,
+    - `KnockoutAerialLightHit`: frapper quelqu'un en volant sans être à une vitesse supersonique,
+    - `KnockoutAerialHeavyHit`: frapper quelqu'un en volant en étant à une vitesse supersonique.
 - Divers:
     - `Death`: se faire démolir par un autre joueur,
     - `Savior`: bloquer 3 tirs au but en un seul match,
@@ -369,13 +369,13 @@ Voici les variables acceptés (chaque variable dépend du mode sélectionné):
 - Distinctions:
     - `MVP`: obtenir le meilleur score dans un match (vous devez faire partie de l'équipe gagnante),
     - `CarTouches`: [...],
-    - `FastestGoal`: [...],
-    - `SlowestGoal`: [...],
+    - `FastestGoal`: accordé si vous êtes celui qui a fait le but le plus rapide,
+    - `SlowestGoal`: accordé si vous êtes celui qui a fait le but le plus lent,
     - `BoostPickups`: [...],
-    - `FurthestGoal`: [...],
-    - `MostBallTouches`: [...],
-    - `MostBoostPickups`: [...],
-    - `FewestBallTouches`: [...].
+    - `FurthestGoal`: accordé si vous êtes celui qui a marqué le but le plus lointain,
+    - `MostBallTouches`: accordé si vous êtes celui qui touche le plus de balle,
+    - `MostBoostPickups`: accordé si vous êtes celui qui a ramassé le plus de pads de boost,
+    - `FewestBallTouches`: accordé si vous êtes celui qui a ramassé le moins de pads de boost.
 
 Certaines de ces variables ont une version `Match` et une version `Cumul` (tel que `DemolitionsMatch` et `DemolitionsCumul`), sachant que la version normale est liée au mode choisi dans le menu.
 Pour les versions normales et celles citées ci-dessus, il y a une version `Team` et une version `Total` (tel que `TeamDemolitionsMatch` et `TeamDemolitionsCumul`).
