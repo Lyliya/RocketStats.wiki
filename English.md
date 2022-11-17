@@ -353,10 +353,10 @@ Available variables:
     - `HighFive`: give a high-flying congratulatory bump to your team's goal-scorer after the goal,
 - Accolades:
     - `MVP`: earn the highest score in a match (you must be on the winning team),
-    - `CarTouches`: How many times you've hit another car,
+    - `CarTouches`: Count how many times you received the accolade,
     - `FastestGoal`: Granted if you're the one with the highest goal speed,
     - `SlowestGoal`: Granted if you're the one with the lowest goal speed,
-    - `BoostPickups`: How many boost pad have you picked up,
+    - `BoostPickups`: Count how many times you received the accolade,
     - `FurthestGoal`: Granted if you're the one that scored from the farthest,
     - `MostBallTouches`: Granted if you're the one with the most ball touches,
     - `MostBoostPickups`: Granted if you're the one with the most boost pads picked up,,
