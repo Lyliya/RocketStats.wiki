@@ -35,6 +35,8 @@ Une fenêtre noir s'ouvrira ensuite et procèdera à l'installation du plugin Ro
 
 ***Note:*** Pour que la procédure d'installation se passe comme expliqué ci-dessus, assurez-vous que BakkesMod est lancé.
 
+En cas de problème, vous pouvez essayer de l'installer directement à partir de bakkesmod dans le jeu. Entrez l'ID 30.
+
 ## GitHub
 
 ### Télécharger le plugin
