@@ -34,6 +34,8 @@ Click on the "__Install with Bakkesmod__" button. You may have a confirmation di
 
 A terminal should open to install the plugin. Follow the instructions on the terminal to complete installation.
 
+If this is not working, you can try installing it directly from bakkesmod in you game. The ID code is 30.
+
 ## GitHub
 
 ### Download the plugin
