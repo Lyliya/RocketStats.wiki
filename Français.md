@@ -534,3 +534,32 @@ Les camemberts vous permettent de créer un cercle inachevé avec des valeurs en
 Il y a quelques paramètres supplémentaires qui peuvent être utilisés dans certains cas:
  - `sign`: prend comme valeur le nom d'une variable (sans les accolades) et permet d'ajouter le signe positif sur la variable spécifiée,
  - `chameleon`: identique à "__sign__", celui-ci passera du vert au rouge si la variable est positive ou négative.
+
+# FAQ
+
+## C'est quoi le code ?
+
+30
+
+## Pourquoi mes stats sont des ## ?
+
+Regarde dans la colonne de droite du menu RS and décoche la case "Masquer la valeur"
+
+## Je viens juste de télécharger le plugin mais ni l'overlay ni l'icone ne s'affiche
+
+Si tu as installé le plugin à la main, tu dois l'activer avant de pouvoir l'utiliser.
+F2 > Plugins > Plugin manager (beta) > Open > rocketstats.dll > Coche la case
+
+Après une installation manuelle, ton jeu est succeptible de planter la première fois, c'est un problème connu. Redémarre ton jeu et tu sera bon !
+
+## Je veux complètement supprimer le plugin, comment le désisntaller proprement ?
+
+1. Assure toi de bien avoir désactivé RS dans bakkesmod (F2 > Plugins > Plugin manager (beta) > Open > RocketStats > Décoche la case)
+1. Supprime tous ces fichiers / dossiers
+
+| Chemin (relatif au dossier de bakkesmod) | Description                  |
+|------------------------------------------|------------------------------|
+| data\RocketStats\                        | Assets et overlays stockés   |
+| data\rocketstats.json                    | Stats de session enregistrés |
+| plugins\RocketStats.dll                  | dll du plugin                |
+| plugins\settings\RocketStats.set         | Fenêtre de config du plugin  |
