@@ -535,7 +535,7 @@ Il y a quelques paramètres supplémentaires qui peuvent être utilisés dans ce
  - `sign`: prend comme valeur le nom d'une variable (sans les accolades) et permet d'ajouter le signe positif sur la variable spécifiée,
  - `chameleon`: identique à "__sign__", celui-ci passera du vert au rouge si la variable est positive ou négative.
 
-# FAQ
+# FAQ - Foire Aux Questions
 
 ## C'est quoi le code ?
 
