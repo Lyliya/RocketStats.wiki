@@ -518,3 +518,32 @@ Pie charts allows you to create an unfinished circle at a specified angle in deg
 There are some other parameters which can be used in some cases:
 - `sign`: takes as a value the name of a variable (without the curly brackets) and allows you to add the positive sign on the specified variable.
 - `chameleon`: same as "__sign__", this one will go from green to red if the variable is positive or negative.
+
+# Frequently Asked Questions / TL;DR
+
+## What's the code ?
+
+30
+
+## Why does all my stats show as ## and not numbers ?
+
+Check the right column in the RS menu and uncheck the top box "Hide value"
+
+## I just downloaded the plugin but the overlay and the icon is not showing up in the main menu
+
+If you installed the plugin manually, you'll have to enable it before you can use it.
+F2 > Plugins > Plugin manager (beta) > Open > rocketstats.dll > Check box
+
+After a manual installation, your game may crash once, that's a known issue. Just restart your game and you'll be good to go!
+
+## I want to delete the plugin completely, how can I properly uninstall it ?
+
+1. Make sure RS is disabled in bakkesmod (F2 > Plugins > Plugin manager (beta) > Open > RocketStats > Uncheck box)
+1. Delete all these folders and files
+
+| Path (relative to bakkesmod folder) | Description                |
+|-------------------------------------|----------------------------|
+| data\RocketStats\                   | stored overlays and assets |
+| data\rocketstats.json               | recorded session stats     |
+| plugins\RocketStats.dll             | plugin dll                 |
+| plugins\settings\RocketStats.set    | plugin config window       |
