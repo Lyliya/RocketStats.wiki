@@ -44,7 +44,7 @@ En cas de problème, vous pouvez essayer de l'installer directement à partir de
 <div align="center"><img src="../blob/master/images/release.png?raw=true" alt="" /></div>
 <br />
 
-Sur la page principale du projet clique sur le lien indiqué par la flèche rouge, ou [cliquez sur ce lien](https://github.com/Arubinu/RocketStats/releases/latest).<br />
+Sur la page principale du projet clique sur le lien indiqué par la flèche rouge, ou [cliquez sur ce lien](https://github.com/Lyliya/RocketStats/releases/latest).<br />
 Cliquez ensuite sur le lien du premier ZIP (qui se nomme `RocketStats_v4.[...].zip`) dans la liste en bas de page pour le télécharger.
 
 ### Ouvrir le dossier de BakkesMod
