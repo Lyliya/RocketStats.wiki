@@ -43,7 +43,7 @@ If this is not working, you can try installing it directly from bakkesmod in you
 <div align="center"><img src="../blob/master/images/release.png?raw=true" alt="" /></div>
 <br />
 
-On the main page of the project, click on the latest release in the side panel, or [click on this link](https://github.com/Arubinu/RocketStats/releases/latest).
+On the main page of the project, click on the latest release in the side panel, or [click on this link](https://github.com/Lyliya/RocketStats/releases/latest).
 
 After that, click on the ZIP file to download it (the file should be named `RocketStats v[...].zip` and at the bottom of the page).
 
