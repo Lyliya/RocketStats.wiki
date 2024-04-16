@@ -65,7 +65,7 @@ Ouvrez le ZIP précédemment téléchargé, sélectionnez les dossiers `data` et
 
 ## Ancienne version (v3.5)
 
-Si vous souhaitez revenir à la version précédente du plugin, téléchargez là [avec ce lien](https://cdn.discordapp.com/attachments/760906555863597096/962422654667747379/RocketStats_v3.5.zip) et suivez la même procédure d'installation proposé pour [GitHub](#ouvrir-le-dossier-de-bakkesmod).
+Si vous souhaitez revenir à la version précédente du plugin, téléchargez là [ici](https://github.com/Lyliya/RocketStats/releases/tag/legacy) et suivez la même procédure d'installation proposé pour [GitHub](#ouvrir-le-dossier-de-bakkesmod).
 
 La nouvelle version permet tout de même des modifications avancées du thème affiché en jeu, vous pouvez donc faire ces modifications en consultant la [partie relatant des thèmes](#modifier-un-th%C3%A8me).
 
